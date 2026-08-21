@@ -1,0 +1,6 @@
+{
+  "databaseURL": "https://Fabricio-s-workspace-detcm7.us-east-1.xata.sh/db/snapcast",
+  "codegen": {
+    "output": "src/xata.ts"
+  }
+}

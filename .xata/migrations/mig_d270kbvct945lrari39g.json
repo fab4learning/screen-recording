@@ -1,0 +1,17 @@
+{
+  "done": true,
+  "migration": {
+    "name": "mig_d270kbvct945lrari39g",
+    "operations": [
+      {
+        "sql": {
+          "up": "CREATE SCHEMA \"bb_00000000000000000000000000_000000\";"
+        }
+      }
+    ]
+  },
+  "migrationType": "pgroll",
+  "name": "mig_d270kbvct945lrari39g",
+  "schema": "public",
+  "startedAt": "2025-08-02T12:53:04.135272Z"
+}
